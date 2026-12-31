@@ -1,6 +1,6 @@
 <div align="center">
 
-# Júnior Dutra
+# Júnior Ferreira
 
 ### Web Developer · Orbit Digital
 
